@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Differential Equation Visualizer</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+   
+</head>
+<body>
+
+<h1>DIFFERENTIAL EQUATION CALCULATOR</h1>
+
+<div class="container">
+
+    <h3>Select Example Equation</h3>
+    <select id="equationSelect">
+        <option value="y">dy/dt = y</option>
+        <option value="t - y">dy/dt = t - y</option>
+        <option value="y*(1-y)">dy/dt = y(1 - y) (Logistic)</option>
+        <!-- <option value="(t-y)">dy/dt = t - y</option> -->
+    </select>
+
+    <h3>Initial Condition</h3>
+    y(0) = <input type="number" id="y0" value="1">
+
+    <h3>Step Size</h3>
+     h =<input type="number" id="step" value="0.1" step="0.01">
+
+    <h3>Time Interval</h3>
+    t from 0 to <input type="number" id="tmax" value="5">
+
+    <br><br>
+    <button onclick="solve()">Solve & Plot</button>
+
+</div>
+
+<div class="container">
+    <h1>GRAPHICAL REPRESENTATION</h1>
+    <canvas id="chart"></canvas>
+</div>
+
+
+
+</body>
+</html>
